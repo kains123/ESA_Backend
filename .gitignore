@@ -1,0 +1,6 @@
+./data_root
+.ESA_*.h5
+artifacts
+data_root
+model_simon.keras
+norm_stats_simon_relu6_reg_f1.npz
